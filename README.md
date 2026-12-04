@@ -11,22 +11,22 @@ Application Python permettant de calculer la moyenne et le résultat des étudia
 
 ## Installation
 Cloner le dépôt :
-git clone URL_DU_DEPOT
+`git clone URL_DU_DEPOT`
 
 Accéder au projet :
-cd gestion_etudiants
+`cd gestion_etudiants`
 
 Créer un environnement virtuel :
-python -m venv venv
+`python -m venv venv`
 
 Installer les dépendances :
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 
 ## Exécution
-python src/main.py
+`python src/main.py`
 
 ## Tests
-python -m pytest -v
+`python -m pytest -v`
 
 ## Auteur
-Abdelghani Bouaouda
+Abdo
